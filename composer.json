@@ -1,0 +1,53 @@
+{
+  "name": "rootvikki/laravel-mpesa-verify",
+  "description": "M-Pesa STK Push and C2B for Laravel that confirms payments with Daraja instead of trusting callbacks.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "mpesa",
+    "daraja",
+    "stk-push",
+    "c2b",
+    "laravel",
+    "kenya",
+    "payments",
+    "reconciliation"
+  ],
+  "authors": [
+    {
+      "name": "Morgan Kanyi"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^12.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^10.0",
+    "phpunit/phpunit": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Rootvikki\\MpesaVerify\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Rootvikki\\MpesaVerify\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Rootvikki\\MpesaVerify\\MpesaServiceProvider"
+      ],
+      "aliases": {
+        "Mpesa": "Rootvikki\\MpesaVerify\\Facades\\Mpesa"
+      }
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "minimum-stability": "stable"
+}
