@@ -20,7 +20,8 @@ M-Pesa STK Push and C2B for Laravel. It never marks an STK payment as paid becau
 Requires PHP 8.2+ and Laravel 12.
 
 ```bash
-composer require rootvikki/laravel-mpesa-verify
+composer config repositories.mpesa-verify vcs https://github.com/rootvikki/laravel-mpesa-verify
+composer require rootvikki/laravel-mpesa-verify:dev-main
 php artisan migrate
 ```
 
